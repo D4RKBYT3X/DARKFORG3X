@@ -1,0 +1,12 @@
+dist/
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+*.log
+*.pdb
+*.zip
+Motor/
+Dados/
+Cache/

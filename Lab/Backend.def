@@ -1,0 +1,7 @@
+LIBRARY Darkforge.Backend.dll
+EXPORTS
+ D3D12SerializeVersionedRootSignature=DfSerialize
+
+
+
+
